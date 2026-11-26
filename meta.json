@@ -1,0 +1,23 @@
+{
+  "repo": "sylenth1-vst-synthesizer",
+  "product": "Sylenth1 VST Synthesizer",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "sylenth1-vst-synthesizer",
+    "sylenth1-vst",
+    "how-to-install-sylenth1-vst",
+    "how-to-setup-sylenth1-vst",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "sylenth1-synthesizer",
+    "sylenth1-for-windows"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Sylenth1 VST Synthesizer"
+}
